@@ -11,30 +11,6 @@ class Livro{
         this.qtdPg = qtdPg;
     }
 
-    public String getTitulo() {
-        return titulo;
-    }
-
-    public void setTitulo(String titulo) {
-        this.titulo = titulo;
-    }
-
-    public String getAutor() {
-        return autor;
-    }
-
-    public void setAutor(String autor) {
-        this.autor = autor;
-    }
-
-    public int getQtdPg() {
-        return qtdPg;
-    }
-
-    public void setQtdPg(int qtdPg) {
-        this.qtdPg = qtdPg;
-    }
-    
        void exibirResumo() {
         System.out.printf("\"%s\" de %s com %d páginas%n", titulo, autor, qtdPg);
     }

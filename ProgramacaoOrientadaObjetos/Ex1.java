@@ -21,19 +21,7 @@ class Produto {
         this.preco = preco;
         this.qtd = qtd;
     }
-
-    public String getNome() {
-        return nome;
-    }
-
-    public double getPreco() {
-        return preco;
-    }
-
-    public int getQtd() {
-        return qtd;
-    }
-
+    
     public void imprimeRelatorio() {
         System.out.println("Nome: " + nome);
         System.out.printf("Preço: R$ %.2f\n", preco);
