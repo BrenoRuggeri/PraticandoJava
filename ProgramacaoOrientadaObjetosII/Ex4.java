@@ -10,7 +10,7 @@ abstract class Notificacao{
         this.mensagem = mensagem;
     }
 
-    public void enviar(){}
+    public abstract void enviar();
 
 
 }
