@@ -11,8 +11,6 @@ abstract class Notificacao{
     }
 
     public abstract void enviar();
-
-
 }
 
 class Email extends Notificacao{
